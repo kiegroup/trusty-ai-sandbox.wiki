@@ -12,4 +12,4 @@ Here are some reference materials that we are collecting for TrustyAI:
 
 **Title:** Feature Interaction in Terms of Prediction Performance
 
-**Abstract:**
+**Abstract:** PDP can be hard to understand so this paper looks at prediction performance in terms of feature interaction. The paper shows a new method for explaining feature importance for ML predictions and how to pick the correct ones to help increase accuracy. 
