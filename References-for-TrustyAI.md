@@ -13,3 +13,29 @@ Here are some reference materials that we are collecting for TrustyAI:
 **Title:** Feature Interaction in Terms of Prediction Performance
 
 **Abstract:** PDP can be hard to understand so this paper looks at prediction performance in terms of feature interaction. The paper shows a new method for explaining feature importance for ML predictions and how to pick the correct ones to help increase accuracy. 
+
+**---------------------------------**
+
+**Link:** https://arxiv.org/pdf/2001.00973.pdf
+
+**Title:** Closing the AI Accountability Gap:Defining an End-to-End Framework for Internal Algorithmic Auditing
+
+**Abstract:**
+
+**---------------------------------**
+
+**Link:** https://github.com/pbiecek/xai_resources
+
+**Repo:** This is a repo for a collection of different XAI resources.
+
+**--------------------------------**
+
+**Link:** https://github.com/amarasovic/interpretability-literature
+
+**Repo:** Notes on interpretability repo.
+
+**--------------------------------**
+
+**Link**: https://github.com/jphall663/awesome-machine-learning-interpretability 
+
+**Repo:** Machine learning interpretability resources.
