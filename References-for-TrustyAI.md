@@ -8,6 +8,8 @@ Here are some reference materials that we are collecting for TrustyAI:
 
 **----------------------------------**
 
-Link: https://www.mdpi.com/2076-3417/9/23/5191
-Title: Feature Interaction in Terms of Prediction Performance
-Abstract: 
+**Link:** https://www.mdpi.com/2076-3417/9/23/5191
+
+**Title:** Feature Interaction in Terms of Prediction Performance
+
+**Abstract:**
