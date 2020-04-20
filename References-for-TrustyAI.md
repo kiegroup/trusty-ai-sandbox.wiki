@@ -39,3 +39,9 @@ Here are some reference materials that we are collecting for TrustyAI:
 **Link**: https://github.com/jphall663/awesome-machine-learning-interpretability 
 
 **Repo:** Machine learning interpretability resources.
+
+**---------------------------------**
+
+**Link:** https://pair-code.github.io/what-if-tool/
+
+**Title:** What If... you could inspect a machine learning model, with minimal coding required?
