@@ -45,3 +45,9 @@ Here are some reference materials that we are collecting for TrustyAI:
 **Link:** https://pair-code.github.io/what-if-tool/
 
 **Title:** What If... you could inspect a machine learning model, with minimal coding required?
+
+**---------------------------------**
+
+**Link:** https://christophm.github.io/interpretable-ml-book/
+
+**Title:** Interpretable Machine Learning: A Guide for Making Black Box Models Explainable.
