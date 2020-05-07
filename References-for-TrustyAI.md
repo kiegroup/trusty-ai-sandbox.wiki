@@ -54,7 +54,7 @@ Here are some reference materials that we are collecting for TrustyAI:
 
 **---------------------------------**
 
-**Link:**https://arxiv.org/pdf/1808.07261.pdf
+**Link:** https://arxiv.org/pdf/1808.07261.pdf
 
 **Title:** FactSheets: Increasing Trust in AI Services Through Supplier Declarations of Conformity
 
