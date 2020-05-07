@@ -51,3 +51,11 @@ Here are some reference materials that we are collecting for TrustyAI:
 **Link:** https://christophm.github.io/interpretable-ml-book/
 
 **Title:** Interpretable Machine Learning: A Guide for Making Black Box Models Explainable.
+
+**---------------------------------**
+
+**Link:**https://arxiv.org/pdf/1808.07261.pdf
+
+**Title:** FactSheets: Increasing Trust in AI Services Through Supplier Declarations of Conformity
+
+**Abstract:** This paper looks at writing FactSheets to describe the creation, training and testing of models. It includes different questions which help to trust the system. 
